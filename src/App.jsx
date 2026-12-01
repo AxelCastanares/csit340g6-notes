@@ -16,7 +16,7 @@ function App() {
     <SettingsContext value={{ largeText, setLargeText }}>
       <div className="bg-[#f5f5f5] font-light text-[#111]">
         <Notes />
-        <Info name="Your Name" />
+        <Info name="Axel A. Castanares" />
       </div>
     </SettingsContext>
   )
